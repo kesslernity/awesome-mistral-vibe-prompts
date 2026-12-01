@@ -6,8 +6,7 @@
 
 > **<!-- n-prompts:start -->49<!-- n-prompts:end --> prompts for Mistral Vibe: <!-- n-work:start -->21<!-- n-work:end --> for Work, <!-- n-scheduled:start -->12<!-- n-scheduled:end --> for scheduled tasks, <!-- n-chat:start -->16<!-- n-chat:end --> for Chat. <!-- n-writes:start -->1<!-- n-writes:end --> of them writes anything, and it says so in its front matter.**
 
-[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-<!-- badge-prompts:start -->[![Prompts](https://img.shields.io/badge/prompts-49-blue)](prompts/)<!-- badge-prompts:end -->
+[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) <!-- badge-prompts:start -->[![Prompts](https://img.shields.io/badge/prompts-49-blue)](prompts/)<!-- badge-prompts:end -->
 [![Checked by](https://img.shields.io/badge/checked%20by-tools%2Fverify.py-green)](tools/verify.py)
 
 Not affiliated with, or endorsed by, Mistral AI. Product behaviour described below was read from Mistral's own documentation on 19 September 2026 and is named as behaviour of a product that moves. The rules the checker enforces are mine.
@@ -313,7 +312,7 @@ Text in, thinking out. Nothing in this folder names a connector or asks for anyt
 
 Vibe Work ships twelve built-in Skills: `challenge-my-thinking`, `data-analysis`, `deep-research`, `doc-coauthoring`, `document-review`, `internal-comms`, `meeting-prep`, `research-synthesis`, `skill-creator`, `stakeholder-translator`, `structured-extraction` and `vibe-work-onboarding`.
 
-<!-- n-overlap:start -->7<!-- n-overlap:end --> prompts here sit next to one of them, and each says so in its front matter with `builtin_overlap`, and says why in its "Before you run it" section. The checker fails a file that names an overlap and then never mentions it. The honest summary: try the built-in first. These exist for the narrower case, usually because they ask for the thing a general skill leaves out, which is normally the list of what could not be established.
+Of the prompts here, <!-- n-overlap:start -->7<!-- n-overlap:end --> sit next to one of them, and each says so in its front matter with `builtin_overlap`, and says why in its "Before you run it" section. The checker fails a file that names an overlap and then never mentions it. The honest summary: try the built-in first. These exist for the narrower case, usually because they ask for the thing a general skill leaves out, which is normally the list of what could not be established.
 
 ## Check before you ship
 
