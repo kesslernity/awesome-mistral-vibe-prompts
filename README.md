@@ -1,16 +1,22 @@
 # Awesome Mistral Vibe Prompts
 
-**Status, read on 23 November 2026.** This repository was written against Mistral's documentation as it stood on 19 September 2026, when its routing page offered three modes. That page is now titled Choose Work or Code. It files Chat as legacy: the tab is being merged into Work and removed progressively, and Enterprise organizations may still see it during a six-month migration window. The Work line now reads "Pick Work for conversations and multi-step work alike", and the Chat line quoted below is gone from the page. So read the three modes below as the September page, and run the Chat prompts here as a conversation in Work once your account no longer has the Chat tab.
+**Being updated for Work and Code.** Mistral is merging Chat into Work. The 21 Work prompts and 12 scheduled prompts below still apply; the 16 Chat prompts are being refiled. Until then, run a Chat prompt as a conversation in Work once your account no longer has the Chat tab. The mode table below quotes Mistral's routing page as it stood on 19 September 2026.
 
 **A prompt is not portable between Vibe's three modes, and the failure is quiet in the direction that matters.** Mistral documents Connectors, approvals and Skills under Work. The Chat page names none of them, and Deep Research launched in Chat redirects you to Work. So a Chat prompt that tells the agent to go and read your mail is pointed at the wrong surface, and whatever comes back is not your mail. A scheduled task is the other end of it: Work with nobody in the room, so the prompt that was safe at your desk on Tuesday is a write nobody watched at six on Sunday morning. This library is therefore sorted by mode, not by topic, and a checker enforces the mode: no scheduled prompt may aim a write verb at anything outside the conversation, and no Chat prompt may name a connector.
 
 > **<!-- n-prompts:start -->49<!-- n-prompts:end --> prompts for Mistral Vibe: <!-- n-work:start -->21<!-- n-work:end --> for Work, <!-- n-scheduled:start -->12<!-- n-scheduled:end --> for scheduled tasks, <!-- n-chat:start -->16<!-- n-chat:end --> for Chat. <!-- n-writes:start -->1<!-- n-writes:end --> of them writes anything, and it says so in its front matter.**
 
-[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Licence: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/) [![check](https://github.com/kesslernity/awesome-mistral-vibe-prompts/actions/workflows/check.yml/badge.svg)](https://github.com/kesslernity/awesome-mistral-vibe-prompts/actions/workflows/check.yml)
 <!-- badge-prompts:start -->[![Prompts](https://img.shields.io/badge/prompts-49-blue)](prompts/)<!-- badge-prompts:end -->
 [![Checked by](https://img.shields.io/badge/checked%20by-tools%2Fverify.py-green)](tools/verify.py)
 
 Not affiliated with, or endorsed by, Mistral AI. Product behaviour described below was read from Mistral's own documentation on 19 September 2026 and is named as behaviour of a product that moves. The rules the checker enforces are mine.
+
+**Start here, free:** [AI Exit Drill, free sample](https://store.kesslernity.com/l/ai-exit-drill-sample?utm_source=github&utm_medium=readme&utm_campaign=amv_prompts&utm_content=first_screen_free): practise switching AI vendors before your contract is renewed.
+
+**Rolling Mistral Vibe out?** [When Not to Use AI](https://store.kesslernity.com/l/nusvz/WHENNOT26?utm_source=github&utm_medium=readme&utm_campaign=amv_prompts&utm_content=first_screen_paid) is the decision framework your teams need whichever model they run. Use code WHENNOT26 for 15% off until 31 December 2026: $24.65.
+
+**Same idea on another platform:** [601 prompts for Microsoft 365 Copilot](https://github.com/kesslernity/awesome-microsoft-copilot-prompts?utm_source=github&utm_medium=readme&utm_campaign=amv_prompts&utm_content=sibling_copilot), the most-used library in this collection.
 
 ---
 
